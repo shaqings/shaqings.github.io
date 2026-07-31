@@ -1,0 +1,48 @@
+{% if site.data.profile.experience %}
+<section class="row mt-3" aria-labelledby="experience-title">
+    <div class="col">
+        <div class="card border-0 shadow-sm bg-white">
+            <div class="card-body p-4">
+                <div class="row px-3 pt-2">
+                    <div class="col">
+                        <h2 id="experience-title" class="h3 mb-0">
+                            <span class="lang-zh">工作与研究经历</span>
+                            <span class="lang-en">Experience</span>
+                        </h2>
+                    </div>
+                </div>
+                <div class="timeline-list px-3 pt-3">
+                    {% for item in site.data.profile.experience %}
+                    <article class="timeline-item d-flex align-items-start">
+                        <img
+                            src="{{ item.logo | relative_url }}"
+                            alt="{{ item.name }}"
+                            class="timeline-logo mr-3">
+                        <div class="timeline-content">
+                            <h3 class="h6 mb-1">
+                                <span class="lang-zh">{{ item.name }}</span>
+                                <span class="lang-en">{{ item.name_en | default: item.name }}</span>
+                            </h3>
+                            {% if item.dept or item.dept_en %}
+                            <div class="small text-muted">
+                                <span class="lang-zh">{{ item.dept }}</span>
+                                <span class="lang-en">{{ item.dept_en | default: item.dept }}</span>
+                            </div>
+                            {% endif %}
+                            <div class="small">
+                                <span class="lang-zh">{{ item.position }}</span>
+                                <span class="lang-en">{{ item.position_en | default: item.position }}</span>
+                            </div>
+                        </div>
+                        <div class="timeline-date ml-auto pl-3 no-break">
+                            <span class="lang-zh">{{ item.date }}</span>
+                            <span class="lang-en">{{ item.date_en | default: item.date }}</span>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}

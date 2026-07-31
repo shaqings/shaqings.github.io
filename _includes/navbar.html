@@ -1,0 +1,32 @@
+<nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
+    <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
+        <a class="navbar-brand" href="{{ '/' | relative_url }}">
+            <strong class="lang-zh">{{ site.data.profile.navbar_name }}</strong>
+            <strong class="lang-en">{{ site.data.profile.navbar_name_en | default: site.data.profile.navbar_name }}</strong>
+        </a>
+        <div class="d-flex align-items-center d-sm-none">
+            {% include language_switch.html class="mr-2" %}
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+                <span class="lang-zh">菜单</span>
+                <span class="lang-en">Menu</span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ml-auto">
+                {% for item in site.data.navigation.pages %}
+                <li class="nav-item {% if item.name == page.navbar_title or include.active_page == item.name %}active{% endif %}">
+                    <a class="nav-link" href="{{ item.url | relative_url }}">
+                        <span class="lang-zh">{{ item.name }}</span>
+                        <span class="lang-en">{{ item.name_en | default: item.name }}</span>
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+            <div class="d-none d-sm-block ml-2">
+                {% include language_switch.html %}
+            </div>
+        </div>
+    </div>
+</nav>

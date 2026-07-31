@@ -1,0 +1,43 @@
+{% if site.data.profile.awards %}
+<section class="row mt-3" aria-labelledby="awards-title">
+    <div class="col">
+        <div class="card border-0 shadow-sm bg-white">
+            <div class="card-body p-4">
+                <div class="row px-3 pt-2">
+                    <div class="col">
+                        <h2 id="awards-title" class="h4 mb-0">
+                            <span class="lang-zh">荣誉与奖项</span>
+                            <span class="lang-en">Honors &amp; Awards</span>
+                        </h2>
+                    </div>
+                </div>
+                <div class="awards-list px-3 pt-3">
+                    {% for item in site.data.profile.awards %}
+                    <article class="award-item d-flex align-items-start">
+                        <div class="award-icon mr-3" aria-hidden="true">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="award-content">
+                            <h3 class="h6 mb-1">
+                                <span class="lang-zh">{{ item.name }}</span>
+                                <span class="lang-en">{{ item.name_en | default: item.name }}</span>
+                            </h3>
+                            {% if item.description or item.description_en %}
+                            <p class="small text-muted mb-0">
+                                <span class="lang-zh">{{ item.description }}</span>
+                                <span class="lang-en">{{ item.description_en | default: item.description }}</span>
+                            </p>
+                            {% endif %}
+                        </div>
+                        <div class="award-date ml-auto pl-3 no-break">
+                            <span class="lang-zh">{{ item.date }}</span>
+                            <span class="lang-en">{{ item.date_en | default: item.date }}</span>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}

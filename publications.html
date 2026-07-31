@@ -1,0 +1,46 @@
+---
+layout: default
+title: 论文
+title_en: Publications
+navbar_title: 论文
+body_attr: >-
+  data-spy="scroll" data-target="#navbar-year" data-offset="100"
+---
+
+{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+
+{% if site.publications.size == 0 %}
+<div class="empty-state card border-0 shadow-sm bg-white">
+    <div class="card-body p-5 text-center">
+        <div class="empty-state-icon"><i class="fas fa-book-open"></i></div>
+        <h2 class="h4 mt-3"><span class="lang-zh">论文列表即将更新</span><span class="lang-en">Publications Coming Soon</span></h2>
+        <p class="text-muted mb-0">
+            <span class="lang-zh">在 <code>_publications/</code> 中添加论文 Markdown 文件后，页面会按年份自动归档。</span>
+            <span class="lang-en">Add publication Markdown files to <code>_publications/</code>; this page will group them by year automatically.</span>
+        </p>
+    </div>
+</div>
+{% else %}
+<div class="row">
+    <div class="col-12 col-lg-10">
+        {% for year in pubs_by_year %}
+        {% assign num_papers = year.items | size %}
+        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
+        <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
+            {% for item in year.items %}
+                {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+            {% endfor %}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="col-2 d-none d-lg-block">
+        <div id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px">
+            {% for year in pubs_by_year %}
+            <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
+            {% endfor %}
+        </div>
+    </div>
+
+</div>
+{% endif %}

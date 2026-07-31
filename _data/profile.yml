@@ -1,0 +1,100 @@
+primary_name: "宋沙清"
+primary_name_en: "Shaqing Song"
+secondary_name: ""
+navbar_name: "个人主页"
+navbar_name_en: "Homepage"
+
+positions:
+- name: "博士研究生"
+  name_en: "Ph.D. Student"
+- name: "中国科学技术大学"
+  name_en: "USTC"
+
+# 填写后会自动显示对应入口；暂时不用的字段请保持注释。
+email: "shaqings@mail.ustc.edu.com"
+# cv_link: /assets/files/cv.pdf
+# gscholar: YOUR_GOOGLE_SCHOLAR_ID
+github: shaqings
+# twitter: YOUR_TWITTER_ID
+# wechat_qrcode: /assets/images/etc/wechat.jpg
+# wechat_prompt: >-
+#   添加好友时请注明<strong>姓名</strong>和<strong>单位</strong>。
+# linkedin: YOUR_LINKEDIN_ID
+# orcid: YOUR_ORCID
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    你好！我目前在中国科学技术大学空间智能课题组（SPIN）攻读博士学位。我的研究兴趣主要包括空间推理与定位、3D/4D 点云理解。欢迎对相关研究感兴趣的朋友与我交流或探讨合作。
+  </p>
+short_bio_en: >-
+  <p>
+    I am currently pursuing my Ph.D. in the Spatial Intelligence Group (SPIN) at the University of Science and Technology of China. My research interests include spatial reasoning and localization, as well as 3D/4D point cloud understanding. Feel free to reach out if you are interested in my research or would like to discuss potential collaborations.
+  </p>
+
+portrait_url: /assets/images/photos/avatar-placeholder.svg
+# portrait_caption: "请将此文件替换为你的个人照片"
+# portrait_caption_en: "Replace this placeholder with your portrait"
+
+# research_interests:
+# - icon: fa-brain
+#   name: "研究方向一"
+#   name_en: "Research Area One"
+#   description: "用一句话概括你的核心问题、方法或应用场景。"
+#   description_en: "Summarize your core problem, method, or application in one sentence."
+# - icon: fa-diagram-project
+#   name: "研究方向二"
+#   name_en: "Research Area Two"
+#   description: "突出与其他方向的联系，以及你希望产生的影响。"
+#   description_en: "Highlight its connection to your other work and the impact you hope to make."
+# - icon: fa-lightbulb
+#   name: "研究方向三"
+#   name_en: "Research Area Three"
+#   description: "可替换为新的研究主题、长期目标或跨学科方向。"
+#   description_en: "Use this for an emerging topic, a long-term goal, or interdisciplinary work."
+
+education:
+- name: "中国科学技术大学"
+  name_en: "University of Science and Technology of China"
+  logo: /assets/images/badges/ustc_logo.png
+  dept: "人工智能与数据科学学院"
+  dept_en: "School of Artificial Intelligence and Data Science"
+  position: "智能科学与技术，博士研究生"
+  position_en: "Ph.D. Student in Intelligence Science and Technology"
+  date: "2026.9 - 至今"
+  date_en: "Sep. 2026 - Present"
+- name: "东北大学"
+  name_en: "Northeastern University"
+  logo: /assets/images/badges/neu_logo.png
+  dept: "信息科学与工程学院"
+  dept_en: "College of Information Science and Engineering"
+  position: "控制科学与工程，工学硕士"
+  position_en: "M.S. in Control Science and Engineering"
+  date: "2023.9 - 2026.7"
+  date_en: "Sep. 2023 - Jul. 2026"
+- name: "河南理工大学"
+  name_en: "Henan Polytechnic University"
+  logo: /assets/images/badges/hpu_logo.jpg
+  dept: "物理与电子信息学院"
+  dept_en: "School of Physics and Electronic Information Engineering"
+  position: "电子信息工程，工学学士"
+  position_en: "B.S. in Electronic Information Engineering"
+  date: "2019.9 - 2023.7"
+  date_en: "Sep. 2019 - Jul. 2023"
+
+# experience:
+# - name: "机构名称"
+#   name_en: "Organization Name"
+#   logo: /assets/images/badges/your-organization.png
+#   position: "职位"
+#   position_en: "Position"
+#   date: "2024"
+#   date_en: "2024"
+
+# awards:
+# - name: "奖项名称"
+#   name_en: "Award Name"
+#   description: "奖项说明（可选）"
+#   description_en: "Optional award description"
+#   date: "2025"
+#   date_en: "2025"
