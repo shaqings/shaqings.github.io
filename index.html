@@ -45,5 +45,9 @@ navbar_title: 首页
         title_en='<i class="fas fa-star"></i> Selected Publications'
         %}
         {% endif %}
+
+        {% if site.visitor_stats.enabled %}
+            {% include widgets/visitor_stats_card.html %}
+        {% endif %}
     </div>
 </div>

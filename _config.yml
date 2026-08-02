@@ -19,7 +19,14 @@ description: "个人简介、研究方向、学术动态与论文成果"
 description_en: "Biography, research interests, academic news, and publications"
 url: "https://shaqings.github.io"
 baseurl: ""
-lang: "zh-CN"
+lang: "en"
+
+# Visitor statistics (set enabled to false to remove the third-party counter).
+visitor_stats:
+  enabled: true
+  provider: "FlagCounter"
+  details_url: "https://info.flagcounter.com/eLR6"
+  image_url: "https://s05.flagcounter.com/count2/eLR6/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_12/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"
 
 # Build settings
 markdown: kramdown

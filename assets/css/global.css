@@ -299,6 +299,23 @@ div.lazy {
     font-size: 1.25rem;
 }
 
+.visitor-stats-content {
+    overflow-x: auto;
+}
+
+.visitor-stats-link {
+    display: inline-block;
+    max-width: 100%;
+    line-height: 0;
+}
+
+.visitor-stats-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 0;
+}
+
 .figure-img {
     border-radius: .85rem;
 }
