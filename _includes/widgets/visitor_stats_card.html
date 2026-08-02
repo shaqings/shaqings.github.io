@@ -1,36 +1,27 @@
-<section class="row mt-3" aria-labelledby="visitor-stats-title">
-    <div class="col">
-        <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-4">
-                <div class="row px-3 pt-2">
-                    <div class="col">
-                        <h2 id="visitor-stats-title" class="h3 mb-0">
-                            <span class="lang-zh">访客统计</span>
-                            <span class="lang-en">Visitor Statistics</span>
-                        </h2>
-                    </div>
-                </div>
-                <div class="visitor-stats-content px-3 pt-3 text-center">
-                    <a
-                        href="{{ site.visitor_stats.details_url }}"
-                        target="_blank"
-                        rel="noopener nofollow"
-                        class="visitor-stats-link"
-                        data-title-zh="查看详细访客统计"
-                        data-title-en="View detailed visitor statistics">
-                        <img
-                            src="{{ site.visitor_stats.image_url }}"
-                            alt="Visitor counts by country and region"
-                            data-alt-zh="按国家和地区统计的访客数量"
-                            data-alt-en="Visitor counts by country and region"
-                            class="visitor-stats-image">
-                    </a>
-                    <p class="small text-muted mb-0 mt-3">
-                        <span class="lang-zh">显示总浏览量和访客所在国家/地区；点击统计图可查看详情。</span>
-                        <span class="lang-en">Shows total page views and visitor countries/regions. Click the counter for details.</span>
-                    </p>
-                </div>
-            </div>
+<details class="visitor-stats-compact">
+    <summary class="visitor-stats-summary">
+        <i class="fas fa-chart-simple mr-1" aria-hidden="true"></i>
+        <span class="lang-zh">访客统计</span>
+        <span class="lang-en">Visitor Statistics</span>
+    </summary>
+    <div class="visitor-stats-popup">
+        <a
+            href="{{ site.visitor_stats.details_url }}"
+            target="_blank"
+            rel="noopener nofollow"
+            class="visitor-stats-link"
+            data-title-zh="查看详细访客统计"
+            data-title-en="View detailed visitor statistics">
+            <img
+                src="{{ site.visitor_stats.image_url }}"
+                alt="Visitor counts by country and region"
+                data-alt-zh="按国家和地区统计的访客数量"
+                data-alt-en="Visitor counts by country and region"
+                class="visitor-stats-image">
+        </a>
+        <div class="visitor-stats-hint mt-2">
+            <span class="lang-zh">点击统计图查看详情</span>
+            <span class="lang-en">Click the counter for details</span>
         </div>
     </div>
-</section>
+</details>

@@ -13,5 +13,10 @@
                 </div>
             </div>
         </div>
+        {% if site.visitor_stats.enabled %}
+        <div class="text-center mb-3">
+            {% include widgets/visitor_stats_card.html %}
+        </div>
+        {% endif %}
     </div>
 </footer>

@@ -299,13 +299,59 @@ div.lazy {
     font-size: 1.25rem;
 }
 
-.visitor-stats-content {
-    overflow-x: auto;
+.visitor-stats-compact {
+    position: relative;
+    display: inline-block;
+}
+
+.visitor-stats-summary {
+    color: var(--muted);
+    cursor: pointer;
+    list-style: none;
+    transition: color .18s ease;
+}
+
+.visitor-stats-summary::-webkit-details-marker {
+    display: none;
+}
+
+.visitor-stats-summary::after {
+    display: inline-block;
+    margin-left: .35rem;
+    content: "\f078";
+    font-family: "Font Awesome 6 Free";
+    font-size: .65em;
+    font-weight: 900;
+    transition: transform .18s ease;
+}
+
+.visitor-stats-summary:hover,
+.visitor-stats-summary:focus-visible {
+    color: var(--primary);
+    outline: none;
+}
+
+.visitor-stats-compact[open] .visitor-stats-summary::after {
+    transform: rotate(180deg);
+}
+
+.visitor-stats-popup {
+    position: absolute;
+    z-index: 20;
+    bottom: calc(100% + .65rem);
+    left: 50%;
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    padding: .75rem;
+    border: 1px solid #e8eef8;
+    border-radius: .75rem;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, .14);
+    transform: translateX(-50%);
 }
 
 .visitor-stats-link {
-    display: inline-block;
-    max-width: 100%;
+    display: block;
     line-height: 0;
 }
 
@@ -314,6 +360,12 @@ div.lazy {
     max-width: 100%;
     height: auto;
     border: 0;
+}
+
+.visitor-stats-hint {
+    color: var(--muted);
+    font-size: .75rem;
+    line-height: 1.3;
 }
 
 .figure-img {
