@@ -1,46 +1,42 @@
 {% if site.data.profile.education %}
 <section class="row mt-3" aria-labelledby="education-title">
     <div class="col">
-        <div class="card border-0 shadow-sm bg-white">
-            <div class="card-body p-4">
-                <div class="row px-3 pt-2">
-                    <div class="col">
-                        <h2 id="education-title" class="h4 mb-0">
-                            <span class="lang-zh">教育经历</span>
-                            <span class="lang-en">Education</span>
-                        </h2>
-                    </div>
-                </div>
-                <div class="timeline-list px-3 pt-3">
-                    {% for item in site.data.profile.education %}
-                    <article class="timeline-item d-flex align-items-start">
+        <div class="education-card bg-white shadow-sm rounded-xl">
+            <h2 id="education-title" class="h6 section-card-title p-3 mb-0 border-bottom border-gray">
+                <i class="fas fa-graduation-cap fa-fw card-title-icon" aria-hidden="true"></i><span class="lang-zh">教育经历</span>
+                <span class="lang-en">Education</span>
+            </h2>
+            <div class="education-list px-3">
+                {% for item in site.data.profile.education %}
+                <article class="education-item d-flex align-items-start">
+                    <div class="entry-leading education-logo-slot mr-3">
                         <img
                             src="{{ item.logo | relative_url }}"
                             alt="{{ item.name }}"
-                            class="timeline-logo mr-3">
-                        <div class="timeline-content">
-                            <h3 class="h6 mb-1">
-                                <span class="lang-zh">{{ item.name }}</span>
-                                <span class="lang-en">{{ item.name_en | default: item.name }}</span>
-                            </h3>
-                            {% if item.dept or item.dept_en %}
-                            <div class="small text-muted">
-                                <span class="lang-zh">{{ item.dept }}</span>
-                                <span class="lang-en">{{ item.dept_en | default: item.dept }}</span>
-                            </div>
-                            {% endif %}
-                            <div class="small">
-                                <span class="lang-zh">{{ item.position }}</span>
-                                <span class="lang-en">{{ item.position_en | default: item.position }}</span>
-                            </div>
+                            class="education-logo">
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-school mb-0">
+                            <span class="lang-zh">{{ item.name }}</span>
+                            <span class="lang-en">{{ item.name_en | default: item.name }}</span>
+                        </h3>
+                        {% if item.dept or item.dept_en %}
+                        <div class="education-department text-muted">
+                            <span class="lang-zh">{{ item.dept }}</span>
+                            <span class="lang-en">{{ item.dept_en | default: item.dept }}</span>
                         </div>
-                        <div class="timeline-date ml-auto pl-3 no-break">
-                            <span class="lang-zh">{{ item.date }}</span>
-                            <span class="lang-en">{{ item.date_en | default: item.date }}</span>
+                        {% endif %}
+                        <div class="education-degree">
+                            <span class="lang-zh">{{ item.position }}</span>
+                            <span class="lang-en">{{ item.position_en | default: item.position }}</span>
                         </div>
-                    </article>
-                    {% endfor %}
-                </div>
+                    </div>
+                    <div class="education-date ml-auto pl-3 no-break">
+                        <i class="lang-zh">{{ item.date }}</i>
+                        <i class="lang-en">{{ item.date_en | default: item.date }}</i>
+                    </div>
+                </article>
+                {% endfor %}
             </div>
         </div>
     </div>

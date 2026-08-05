@@ -29,10 +29,10 @@ short_bio: >-
   </p>
 short_bio_en: >-
   <p>
-    I am currently pursuing my Ph.D. in the Spatial Intelligence Group (SPIN) at the University of Science and Technology of China. My research interests include spatial reasoning and localization, as well as 3D/4D point cloud understanding. Feel free to reach out if you are interested in my research or would like to discuss potential collaborations.
+    Hi! I am currently pursuing my Ph.D. in the Spatial Intelligence Group (SPIN) at the University of Science and Technology of China. My research interests include spatial reasoning and localization, as well as 3D/4D point cloud understanding. Feel free to reach out if you are interested in my research or would like to discuss potential collaborations.
   </p>
 
-portrait_url: /assets/images/photos/avatar-placeholder.svg
+portrait_url: /assets/images/photos/myphoto.png
 # portrait_caption: "请将此文件替换为你的个人照片"
 # portrait_caption_en: "Replace this placeholder with your portrait"
 
@@ -91,10 +91,30 @@ education:
 #   date: "2024"
 #   date_en: "2024"
 
-# awards:
-# - name: "奖项名称"
-#   name_en: "Award Name"
-#   description: "奖项说明（可选）"
-#   description_en: "Optional award description"
-#   date: "2025"
-#   date_en: "2025"
+awards:
+- name: "东北大学优秀研究生"
+  name_en: "Outstanding Graduate Student, Northeastern University"
+  # description: "奖项说明（可选）"
+  # description_en: "Optional award description"
+  year: "2025"
+  # date: "10月" # Optional; delete this line if no exact date is needed.
+  # date_en: "Oct" # Optional English date.
+# - name: "东北大学研究生一等奖学金"
+#   name_en: "First-Class Graduate Scholarship, Northeastern University"
+#   year: "2025"
+#   date: "10-01"
+#   date_en: "Oct 01"
+- name: "第八届中国大学生“互联网+”创新创业大赛全国铜奖"
+  name_en: "National Bronze Award, 8th China College Students “Internet+” Competition"
+  year: "2023"
+  # date: "10-01"
+  # date_en: "Oct 01"
+- name: "第九届“大唐杯”全国大学生新一代信息通信大赛国家级一等奖"
+  name_en: "National First Prize, 9th Datang Cup ICT Competition"
+  year: "2022"
+- name: "第十一届中国工程机器人大赛暨国际公开赛国家级一等奖"
+  name_en: "National First Prize, 11th China Engineering Robot Competition"
+  year: "2022"
+- name: "第十届中国工程机器人大赛暨国际公开赛国家级一等奖"
+  name_en: "National First Prize, 10th China Engineering Robot Competition"
+  year: "2021"

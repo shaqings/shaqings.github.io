@@ -1,8 +1,8 @@
 {% assign publications = include.publications %}
 <div class="my-3 p-0 bg-white shadow-sm rounded-xl">
-    <h6 class="border-bottom border-gray p-3 mb-0">
-        <span class="lang-zh">{% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star"></i> 精选论文{% endif %}</span>
-        <span class="lang-en">{% if include.title_en %}{{ include.title_en }}{% else %}<i class="fas fa-star"></i> Selected Publications{% endif %}</span>
+    <h6 class="section-card-title border-bottom border-gray p-3 mb-0">
+        <span class="lang-zh">{% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star fa-fw card-title-icon"></i>精选论文{% endif %}</span>
+        <span class="lang-en">{% if include.title_en %}{{ include.title_en }}{% else %}<i class="fas fa-star fa-fw card-title-icon"></i>Selected Publications{% endif %}</span>
         <a href="{{ 'publications' | relative_url }}">
             <span class="lang-zh">（查看全部 <i class="fas fa-angle-double-right"></i>）</span>
             <span class="lang-en">(View all <i class="fas fa-angle-double-right"></i>)</span>

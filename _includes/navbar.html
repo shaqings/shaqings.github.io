@@ -16,12 +16,21 @@
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto">
                 {% for item in site.data.navigation.pages %}
+                {% assign nav_item_enabled = true %}
+                {% if item.feature %}
+                    {% assign feature_config = site.data.display[item.feature] %}
+                    {% if feature_config.enabled == false %}
+                        {% assign nav_item_enabled = false %}
+                    {% endif %}
+                {% endif %}
+                {% if nav_item_enabled %}
                 <li class="nav-item {% if item.name == page.navbar_title or include.active_page == item.name %}active{% endif %}">
                     <a class="nav-link" href="{{ item.url | relative_url }}">
                         <span class="lang-zh">{{ item.name }}</span>
                         <span class="lang-en">{{ item.name_en | default: item.name }}</span>
                     </a>
                 </li>
+                {% endif %}
                 {% endfor %}
             </ul>
             <div class="d-none d-sm-block ml-2">

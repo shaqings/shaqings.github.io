@@ -7,3 +7,7 @@ pages:
 - name: 论文
   name_en: Publications
   url: /publications
+- name: 展示
+  name_en: Showcase
+  url: /showcase
+  feature: showcase

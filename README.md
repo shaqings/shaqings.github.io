@@ -105,6 +105,7 @@ Windows PowerShell 也可以使用项目脚本：
 - `_data/navigation.yml`：导航栏
 - `_news/`：学术动态
 - `_publications/`：论文
+- `_showcase/`：Showcase 展示条目；页面开关为 `_data/display.yml` 中的 `showcase.enabled`
 - `assets/images/`：头像、机构标识和论文封面
 - `_config.yml`：Jekyll 与站点配置
 
